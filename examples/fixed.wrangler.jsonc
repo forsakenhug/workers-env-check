@@ -1,0 +1,11 @@
+{
+  "name": "demo-worker",
+  "vars": { "LOG_LEVEL": "warn" },
+  "d1_databases": [{ "binding": "DB", "database_id": "example-production" }],
+  "env": {
+    "staging": {
+      "vars": { "LOG_LEVEL": "debug" },
+      "d1_databases": [{ "binding": "DB", "database_id": "example-staging" }]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  // Intentionally broken fixture for the README quick start.
+  "name": "demo-worker",
+  "vars": { "LOG_LEVEL": "warn" },
+  "d1_databases": [{ "binding": "DB", "database_id": "example-production" }],
+  "env": {
+    "staging": {
+      "d1_databases": [{ "binding": "DB", "database_id": "example-production" }],
+    },
+  },
+}
